@@ -84,10 +84,6 @@ Rule sources: [wazuh/rules](wazuh/rules)
 | Test | Simulated attack | Rule fired | Screenshot |
 |---|---|---|---|
 | T-01 | SSH brute force with Hydra | 100100 | [view](screenshots/02-ssh-bruteforce.png) |
-| T-03 | SMB logon brute force with NetExec | 100110 | _screenshot coming soon_ |
-| T-04 | Encoded PowerShell | 100200 | _screenshot coming soon_ |
-| T-06 | PowerShell download cradle | 100201, 100203 | _screenshot coming soon_ |
-| T-07 | New Windows admin account | 100300, 100301 | _screenshot coming soon_ |
 | T-08 | New Linux sudo user | 100310, 100311 | [view](screenshots/07-new-admin-linux.png) |
 | T-09 | Sensitive file tampering | 100400 | [view](screenshots/08-fim.png) |
 | T-12 | Honeypot session with commands and download | 100504-100506 | [view](screenshots/09-honeypot-session.png) |
