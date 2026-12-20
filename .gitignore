@@ -1,0 +1,31 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Secrets and generated credentials - never commit
+.env
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+wazuh-install-files.tar
+wazuh-passwords.txt
+*passwords*.txt
+
+# Large lab artifacts
+*.ova
+*.vdi
+*.vmdk
+*.iso
+*.pcap
+*.pcapng
+
+# Logs captured during testing
+*.log
+cowrie/var/
+logs/
